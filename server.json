@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.NBrain-Studio/nbrain-uae-hie-fhir",
+  "description": "UAE NABIDH, Malaffi & Riayati HL7 v2.5.1 / FHIR R4 validator, ADHICS v2 auditor & Mirth Connect generator.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/NBrain-Studio/nbrain-uae-hie-fhir",
+    "source": "github"
+  }
+}

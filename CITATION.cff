@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this UAE HIE HL7/FHIR toolkit in clinical integration or research, please cite it as below."
+title: "NBrain UAE HIE Toolkit: Open-Source HL7 v2.5.1, FHIR R4, ADHICS v2, and Mirth Connect Validator for NABIDH, Malaffi, and Riayati"
+version: 1.0.0
+date-released: 2026-12-06
+license: MIT
+url: "https://nbra.in/labs/uae-hie"
+repository-code: "https://github.com/NBrain-Studio/nbrain-uae-hie-fhir"
+authors:
+  - family-names: "Badr Eldin"
+    given-names: "Nadeem Mohamed"
+    orcid: "https://orcid.org/0009-0005-5836-2631"
+    website: "https://nadeembadr.com"
+    affiliation: "NBrain (nbra.in)"
