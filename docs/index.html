@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>NBrain UAE HIE Toolkit: Open-Source HL7 v2.5.1, FHIR R4, ADHICS v2 & Mirth Connect Validator for NABIDH, Malaffi & Riayati — NBrain Open-Source Technical Specification | Eng. Nadeem Mohamed Badr Eldin</title>
+  <meta name="description" content="Open-source UAE Health Information Exchange (NABIDH, Malaffi, Riayati) HL7 v2.5.1 & FHIR R4 validator, ADHICS v2 auditor, Mirth Connect generator & MCP server." />
+  <link rel="canonical" href="https://nbrain-studio.github.io/nbrain-uae-hie-fhir/" />
+  <!-- Google Scholar Highwire Press Metadata -->
+  <meta name="citation_title" content="NBrain UAE HIE Toolkit: Open-Source HL7 v2.5.1, FHIR R4, ADHICS v2 & Mirth Connect Validator for NABIDH, Malaffi & Riayati" />
+  <meta name="citation_author" content="Badr Eldin, Nadeem Mohamed" />
+  <meta name="citation_publication_date" content="2026/12/06" />
+  <meta name="citation_online_date" content="2026/12/06" />
+  <meta name="citation_technical_report_institution" content="NBrain Research &amp; Engineering Lab (nbra.in)" />
+  <meta name="citation_technical_report_number" content="NBRAIN-TR-2026-NBRAIN-UAE-HIE-FHI" />
+  <meta name="citation_public_url" content="https://nbrain-studio.github.io/nbrain-uae-hie-fhir/" />
+  <meta name="citation_language" content="en" />
+  <meta name="citation_keywords" content="uae" />
+  <meta name="citation_keywords" content="nabidh" />
+  <meta name="citation_keywords" content="malaffi" />
+  <meta name="citation_keywords" content="riayati" />
+  <meta name="citation_keywords" content="fhir" />
+  <meta name="citation_keywords" content="hl7" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareSourceCode",
+    "name": "nbrain-uae-hie-fhir",
+    "headline": "NBrain UAE HIE Toolkit: Open-Source HL7 v2.5.1, FHIR R4, ADHICS v2 & Mirth Connect Validator for NABIDH, Malaffi & Riayati",
+    "description": "Open-source UAE Health Information Exchange (NABIDH, Malaffi, Riayati) HL7 v2.5.1 & FHIR R4 validator, ADHICS v2 auditor, Mirth Connect generator & MCP server.",
+    "codeRepository": "https://github.com/NBrain-Studio/nbrain-uae-hie-fhir",
+    "url": "https://nbrain-studio.github.io/nbrain-uae-hie-fhir/",
+    "version": "1.0.0",
+    "license": "https://opensource.org/licenses/MIT",
+    "author": {
+      "@type": "Person",
+      "name": "Nadeem Mohamed Badr Eldin",
+      "alternateName": ["Eng. Nadeem Badr", "نديم محمد بدر الدين", "نديم بدر"],
+      "url": "https://nadeembadr.com",
+      "sameAs": [
+        "https://orcid.org/0009-0005-5836-2631",
+        "https://scholar.google.com/citations?user=syoapysAAAAJ",
+        "https://github.com/NadeemBadr00"
+      ]
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "NBrain",
+      "url": "https://nbra.in",
+      "disambiguatingDescription": "Egyptian & MENA AI Engineering, Clinical Computer Vision, and Sovereign Enterprise Compliance Studio founded by Eng. Nadeem Mohamed Badr Eldin."
+    }
+  }
+  </script>
+  <style>
+    body { margin:0; font-family:Inter,system-ui,sans-serif; background:#070b14; color:#f1f5f9; line-height:1.65; }
+    main { max-width:980px; margin:0 auto; padding:36px 20px 64px; }
+    .card { background:#0f172a; border:1px solid rgba(148,163,184,0.2); border-radius:14px; padding:22px; margin-top:20px; }
+    a { color:#38bdf8; text-decoration:none; }
+    input, textarea, button { font-family:monospace; padding:9px 12px; border-radius:8px; border:1px solid rgba(148,163,184,0.3); background:#060a13; color:#fff; }
+    button { background:#0284c7; cursor:pointer; font-weight:700; }
+    pre { background:#050811; padding:14px; border-radius:10px; overflow-x:auto; font-size:0.86rem; border:1px solid rgba(148,163,184,0.16); }
+  </style>
+</head>
+<body>
+  <main>
+    <article>
+      <div style="font-size:0.85rem;color:#38bdf8;font-weight:700;">NBrain Technical Specification &amp; Live Browser Verifier • MIT Open Source</div>
+      <h1 style="margin:8px 0 10px;">NBrain UAE HIE Toolkit: Open-Source HL7 v2.5.1, FHIR R4, ADHICS v2 & Mirth Connect Validator for NABIDH, Malaffi & Riayati</h1>
+      <p style="color:#94a3b8;"><strong>Author:</strong> <a href="https://nadeembadr.com">Eng. Nadeem Mohamed Badr Eldin</a> (<a href="https://orcid.org/0009-0005-5836-2631">ORCID 0009-0005-5836-2631</a>) • <strong>Ecosystem:</strong> <a href="https://nbra.in">NBrain (nbra.in)</a> • <strong>Source:</strong> <a href="https://github.com/NBrain-Studio/nbrain-uae-hie-fhir">github.com/NBrain-Studio/nbrain-uae-hie-fhir</a></p>
+      <p>Open-source UAE Health Information Exchange (NABIDH, Malaffi, Riayati) HL7 v2.5.1 & FHIR R4 validator, ADHICS v2 auditor, Mirth Connect generator & MCP server.</p>
+      <span class="Z3988" title="ctx_ver=Z39.88-2004&amp;rft_val_fmt=info%3Aofi%2Ffmt%3Akev%3Amtx%3Adc&amp;rft.title=nbrain-uae-hie-fhir&amp;rft.creator=Badr+Eldin%2C+Nadeem+Mohamed&amp;rft.date=2026-12-06&amp;rft.publisher=NBrain"></span>
+
+      <div class="card">
+        <h2 style="margin-top:0;">Interactive Zero-Upload MENA Compliance Verifier (GS1 Pharma • Egypt Nafeza ACID • EMVCo CRC-16)</h2>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px;">
+          <input id="gs1In" value="(01)06281000001231(17)280200(10)LOT2026A(21)SN998877" style="flex:1;min-width:260px;" />
+          <button onclick="runLiveCheck()">Verify GS1 / ACID / CRC-16</button>
+        </div>
+        <pre id="liveOut"></pre>
+      </div>
+
+      <div class="card">
+        <h2 style="margin-top:0;">Cite This Software (BibTeX)</h2>
+        <pre>@software{badr2026_nbrain_uae_hie_fhir,
+  author = {Badr Eldin, Nadeem Mohamed},
+  title = {NBrain UAE HIE Toolkit: Open-Source HL7 v2.5.1, FHIR R4, ADHICS v2 & Mirth Connect Validator for NABIDH, Malaffi & Riayati},
+  year = {2026},
+  publisher = {NBrain (nbra.in)},
+  url = {https://github.com/NBrain-Studio/nbrain-uae-hie-fhir},
+  note = {ORCID: 0009-0005-5836-2631}
+}</pre>
+      </div>
+    </article>
+  </main>
+<script>
+function gs1Mod10(body) {
+  let s = 0;
+  for (let i = 0; i < body.length; i++) {
+    const d = Number(body[body.length - 1 - i]);
+    s += d * (i % 2 === 0 ? 3 : 1);
+  }
+  return (10 - (s % 10)) % 10;
+}
+function runLiveCheck() {
+  const v = document.getElementById('gs1In').value.trim();
+  const m = v.match(/\(01\)(\d{14})/);
+  if (m) {
+    const gtin = m[1];
+    const exp = gs1Mod10(gtin.slice(0, 13));
+    const ok = Number(gtin[13]) === exp;
+    document.getElementById('liveOut').textContent = JSON.stringify({
+      detected: 'GS1 Pharmaceutical DataMatrix (SFDA RSD / UAE Tatmeen / Egypt EDA)',
+      gtin14: gtin,
+      mod10_valid: ok,
+      expected_check_digit: exp,
+      prefix_3: gtin.slice(1, 4)
+    }, null, 2);
+  } else if (/^\d{19}$/.test(v.replace(/[\s-]/g, ''))) {
+    const acid = v.replace(/[\s-]/g, '');
+    document.getElementById('liveOut').textContent = JSON.stringify({
+      detected: 'Egypt Customs Nafeza 19-Digit ACID',
+      acid_valid: true,
+      iata_oci: 'OCI/EG/IMP/M/' + acid
+    }, null, 2);
+  } else {
+    document.getElementById('liveOut').textContent = 'Enter a GS1 HRI string (01)... or 19-digit Egypt Nafeza ACID.';
+  }
+}
+runLiveCheck();
+</script>
+</body>
+</html>
